@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "WorkLink",
+    "slug": "worklink",
+    "scheme": "worklink",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "web": { "bundler": "metro" }
+  }
+}
