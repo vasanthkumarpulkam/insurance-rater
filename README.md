@@ -7,7 +7,6 @@
 [![Express](https://img.shields.io/badge/Express-4-000000?logo=express&logoColor=white)](https://expressjs.com)
 [![Python](https://img.shields.io/badge/Python-3.9+-3776AB?logo=python&logoColor=white)](https://python.org)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ---
 
@@ -166,10 +165,6 @@ insurance-rater/
 ## Security notes
 
 The `/api/ml/install-deps` and `/api/ml/train-models` endpoints spawn Python subprocesses and are currently **unauthenticated**. Do not expose this server publicly without adding authentication to those routes.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
 
 ## Author
 
