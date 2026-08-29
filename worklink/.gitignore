@@ -1,0 +1,14 @@
+node_modules
+.DS_Store
+dist
+build
+.env
+.expo
+.turbo
+coverage
+*.log
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+android
+ios
